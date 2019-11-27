@@ -39,7 +39,7 @@ COPY --from=0 /app/main /app
 ```
 docker build -f Dockerfile.multi -t my-docker-go-app .
 ```
--You can replace My-Docker-Go-App with any tag of your choice.
+-You can replace my-docker-go-app with any tag of your choice.
 
 #Check Build Images
 ```
@@ -49,7 +49,7 @@ docker images
 
 #The image can be launched and deployed without any changes.
 ```
-docker run -d -p 80:80 My-Docker-Go-app
+docker run -d -p 80:80 my-docker-go-app
 curl localhost
 ```
 
