@@ -45,6 +45,11 @@ docker build -f Dockerfile.multi -t my-docker-go-app .
 ```
 docker images
 ```
+```
+
+```
+
+
 -You will see 2 docker images build at the same time and can compare size differences in both images.
 
 #The image can be launched and deployed without any changes.
