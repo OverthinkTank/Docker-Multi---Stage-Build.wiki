@@ -1,8 +1,8 @@
 Welcome to the Docker-MultiStage-Build wiki! \
+**#Demonstartion of a multi-stage build for docker Images. You can play around if you already have your own docker image.** \
+#Goal: _To reduce Docker Image Size using multi-Stage Build for faster build and deployment into a container._
 
-#Goal: To reduce Docker Image Size using multi-Stage Build for faster build and deployment into a container.
-
-#Run all below commands in Docker Quickstart Terminal for Windows.
+Run all below commands in Docker Quickstart Terminal for Windows.
 # Download
 ```
 git clone https://github.com/OverthinkTank/Docker-Multi---Stage-Build.git
