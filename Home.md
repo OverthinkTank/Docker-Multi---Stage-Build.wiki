@@ -1,6 +1,6 @@
 Welcome to the Docker-MultiStage-Build wiki! \
-**#Demonstartion of a multi-stage build for docker Images. You can play around if you already have your own docker image.** \
-#Goal: _To reduce Docker Image Size using multi-Stage Build for faster build and deployment into a container._
+#Demonstartion of a multi-stage build for docker Images. You can play around if you already have your own docker image. \
+**#Goal: _To reduce Docker Image Size using multi-Stage Build for faster build and deployment into a container._**
 
 Run all below commands in Docker Quickstart Terminal for Windows.
 # Download
@@ -46,10 +46,9 @@ docker build -f Dockerfile.multi -t my-docker-go-app .
 docker images
 ```
 ```
-
+my-docker-go-app         latest     62d8e83e6825        6 days ago        13.1MB   
+<none>                   <none>     35098251d2da        6 days ago        293MB   
 ```
-
-
 -You will see 2 docker images build at the same time and can compare size differences in both images.
 
 #The image can be launched and deployed without any changes.
