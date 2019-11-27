@@ -1,0 +1,61 @@
+Welcome to the Docker-MultiStage-Build wiki! \
+
+#Goal: To reduce Docker Image Size using multi-Stage Build for faster build and deployment into a container.
+
+#Run all below commands in Docker Quickstart Terminal for Windows.
+# Download
+```
+git clone https://github.com/OverthinkTank/Docker-Multi---Stage-Build.git
+```
+#Change the current working directory. 
+```
+cd Docker-Multi---Stage-Build/Team_Ace_it
+```
+
+#Build Multi-stage docker file 
+```
+cat > Dockerfile.multi
+```
+#Paste this code in Dockerfile.multi and save it. (Ctrl + c) to exit for windows.
+```
+#Stage 1 - Change Base image to Alpine
+FROM golang:1.6-alpine
+
+RUN mkdir /app
+ADD . /app/
+WORKDIR /app
+RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -o main .
+
+#Stage 2
+FROM alpine
+EXPOSE 80
+CMD ["/app"]
+
+# Copy from 1st Stage
+COPY --from=0 /app/main /app
+```
+
+#Building Docker Image. 
+```
+docker build -f Dockerfile.multi -t my-docker-go-app .
+```
+-You can replace My-Docker-Go-App with any tag of your choice.
+
+#Check Build Images
+```
+docker images
+```
+-You will see 2 docker images build at the same time and can compare size differences in both images.
+
+#The image can be launched and deployed without any changes.
+```
+docker run -d -p 80:80 My-Docker-Go-app
+curl localhost
+```
+
+
+
+
+
+
+

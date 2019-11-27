@@ -1,2 +1,0 @@
-Welcome to the Docker-MultiStage-Build wiki!
-#Goal: To reduce Docker Image Size using multi-Stage Build.
