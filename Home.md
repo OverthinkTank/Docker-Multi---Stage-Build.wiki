@@ -1,5 +1,5 @@
 Welcome to the Docker-MultiStage-Build wiki! \
-#Demonstartion of a multi-stage build for docker Images. You can play around if you already have your own docker image. \
+#You can play around if you already have your own docker image. It might not work for every docker image. \
 **#Goal: _To reduce Docker Image Size using multi-Stage Build for faster build and deployment into a container._**
 
 Run all below commands in Docker Quickstart Terminal for Windows.
@@ -7,12 +7,12 @@ Run all below commands in Docker Quickstart Terminal for Windows.
 ```
 git clone https://github.com/OverthinkTank/Docker-Multi---Stage-Build.git
 ```
-#Change the current working directory. 
+#Change the current working directory.(Depending on where you have stored in your system). Make sure you change directory to Docker-Multi---stage-Build/Team_Ace_It 
 ```
 cd Docker-Multi---Stage-Build/Team_Ace_it
 ```
 
-#Build Multi-stage docker file 
+#Build Multi-stage docker file. You can give any name instead of _Dockerfile.multi_. We have used it just for simplicity purposes. 
 ```
 cat > Dockerfile.multi
 ```
@@ -39,7 +39,7 @@ COPY --from=0 /app/main /app
 ```
 docker build -f Dockerfile.multi -t my-docker-go-app .
 ```
--You can replace my-docker-go-app with any tag of your choice.
+-You can replace _my-docker-go-app_ with any tag of your choice.
 
 #Check Build Images
 ```
