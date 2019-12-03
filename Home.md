@@ -59,7 +59,8 @@ curl localhost
 ```
 
 #You can play around if you already have your own docker image. It might not work for every docker image. 
-Another implementation reference: https://blog.alexellis.io/mutli-stage-docker-builds/
+
+Another implementation reference: https://blog.alexellis.io/mutli-stage-docker-builds/ \
 ---END---
 
 
