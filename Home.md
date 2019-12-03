@@ -12,7 +12,7 @@ git clone https://github.com/OverthinkTank/Docker-Multi---Stage-Build.git
 ```
 cd Docker-Multi---Stage-Build/Team_Ace_it
 ```
-
+# Multi-stage Image reduction
 #Build Multi-stage docker file. You can give any name instead of _Dockerfile.multi_. We have used it just for easy understanding. 
 ```
 cat > Dockerfile.multi
@@ -27,7 +27,7 @@ ADD . /app/
 WORKDIR /app
 RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -o main .
 
-#Stage 2
+#Stage 2 
 FROM alpine
 EXPOSE 80
 CMD ["/app"]
@@ -35,7 +35,7 @@ CMD ["/app"]
 # Copy from 1st Stage
 COPY --from=0 /app/main /app
 ```
-
+# Build
 #Building Docker Image. 
 ```
 docker build -f Dockerfile.multi -t my-docker-go-app .
@@ -60,6 +60,7 @@ curl localhost
 
 #You can play around if you already have your own docker image. It might not work for every docker image. 
 
+## Additional Reference
 Another implementation reference: https://blog.alexellis.io/mutli-stage-docker-builds/ \
 ---END---
 
