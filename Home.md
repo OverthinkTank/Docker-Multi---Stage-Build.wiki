@@ -1,18 +1,19 @@
-Welcome to the Docker-MultiStage-Build wiki! \
-#You can play around if you already have your own docker image. It might not work for every docker image. \
+Welcome to the Docker-MultiStage-Build wiki. This is a simple demonstration of multi-stage-build for docker go lang http server to reduce image size. 
+
 **#Goal: _To reduce Docker Image Size using multi-Stage Build for faster build and deployment into a container._**
 
-Run all below commands in Docker Quickstart Terminal for Windows.
+Before starting make sure your installation is correct and your present working directory is configured properly.Run all below commands in Docker Quickstart Terminal for Windows.
+
 # Download
 ```
 git clone https://github.com/OverthinkTank/Docker-Multi---Stage-Build.git
 ```
-#Change the current working directory.(Depending on where you have stored in your system). Make sure you change directory to Docker-Multi---stage-Build/Team_Ace_It 
+#Change the current working directory (depending on where you have stored in your system). Make sure you change directory to Docker-Multi---stage-Build/Team_Ace_It by the following command.
 ```
 cd Docker-Multi---Stage-Build/Team_Ace_it
 ```
 
-#Build Multi-stage docker file. You can give any name instead of _Dockerfile.multi_. We have used it just for simplicity purposes. 
+#Build Multi-stage docker file. You can give any name instead of _Dockerfile.multi_. We have used it just for easy understanding. 
 ```
 cat > Dockerfile.multi
 ```
@@ -57,7 +58,9 @@ docker run -d -p 80:80 my-docker-go-app
 curl localhost
 ```
 
+#You can play around if you already have your own docker image. It might not work for every docker image. 
 
+---END---
 
 
 
